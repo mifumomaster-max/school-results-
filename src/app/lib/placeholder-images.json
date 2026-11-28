@@ -1,0 +1,29 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "app-logo",
+      "description": "HKDC System Logo - Educational Shield",
+      "imageUrl": "https://picsum.photos/seed/hkdc-logo/400/400",
+      "imageHint": "shield logo"
+    },
+    {
+      "id": "student-avatar-1",
+      "description": "Student portrait in a classroom setting",
+      "imageUrl": "https://picsum.photos/seed/std1/200/200",
+      "imageHint": "student portrait"
+    },
+    {
+      "id": "student-avatar-2",
+      "description": "Student smiling in a library",
+      "imageUrl": "https://picsum.photos/seed/std2/200/200",
+      "imageHint": "student smiling"
+    },
+    {
+      "id": "school-banner",
+      "description": "A bright modern school hallway",
+      "imageUrl": "https://picsum.photos/seed/school/1200/400",
+      "imageHint": "school hallway"
+    }
+  ]
+}

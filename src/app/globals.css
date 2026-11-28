@@ -1,0 +1,102 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Pure Rich Gold Theme - NO WHITE ALLOWED */
+    --background: 45 75% 85%; /* Saturated rich gold background */
+    --foreground: 43 25% 10%;
+    
+    --card: 45 65% 82%; 
+    --card-foreground: 43 25% 15%;
+    
+    --popover: 45 65% 82%;
+    --popover-foreground: 43 25% 15%;
+    
+    --primary: 43 90% 32%; 
+    --primary-foreground: 0 0% 100%;
+    
+    --secondary: 43 45% 72%;
+    --secondary-foreground: 43 25% 20%;
+    
+    --muted: 43 25% 72%;
+    --muted-foreground: 43 15% 35%;
+    
+    --accent: 43 90% 32%;
+    --accent-foreground: 0 0% 100%;
+    
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    
+    --border: 43 35% 60%;
+    --input: 43 35% 60%;
+    --ring: 43 90% 32%;
+    
+    --radius: 1.25rem;
+
+    --sidebar-background: 45 70% 78%;
+    --sidebar-foreground: 43 35% 18%;
+    --sidebar-primary: 43 90% 32%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 43 90% 70%;
+    --sidebar-accent-foreground: 43 90% 15%;
+    --sidebar-border: 43 35% 60%;
+    --sidebar-ring: 43 90% 32%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-headline;
+  }
+}
+
+.bg-gold-gradient {
+  background: linear-gradient(135deg, #B8860B, #FFD700, #DAA520, #FFD700, #8B4513);
+  background-size: 400% 400%;
+  animation: shine 15s ease infinite;
+}
+
+@keyframes shine {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Force override ALL white backgrounds */
+.bg-white, .bg-white\/50, .bg-background\/95, .bg-card, .bg-card\/50, .bg-sidebar {
+  background-color: hsl(var(--card)) !important;
+}
+
+.bg-popover {
+  background-color: hsl(var(--popover)) !important;
+}
+
+input, textarea, select, [role="combobox"] {
+  background-color: hsl(var(--card) / 0.5) !important;
+  border-color: hsl(var(--primary) / 0.3) !important;
+  color: hsl(var(--foreground)) !important;
+}
+
+/* Custom Scrollbar for the Gold Theme */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: hsl(var(--background));
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--primary) / 0.4);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--primary) / 0.6);
+}
